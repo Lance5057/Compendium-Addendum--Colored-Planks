@@ -31,9 +31,9 @@ import net.neoforged.neoforge.registries.DeferredHolder;
 import net.neoforged.neoforge.registries.DeferredItem;
 import net.neoforged.neoforge.registries.DeferredRegister;
 
-@Mod(AddendumColoredPlanks.MODID)
+@Mod(AddendumColoredPlanks.MOD_ID)
 public class AddendumColoredPlanks {
-    public static final String MODID = "addendum_colored_planks";
+    public static final String MOD_ID = "addendum_colored_planks";
     public static final Logger LOGGER = LogUtils.getLogger();
 
     public AddendumColoredPlanks(IEventBus modEventBus, ModContainer modContainer) {

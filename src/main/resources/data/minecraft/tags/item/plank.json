@@ -1,0 +1,20 @@
+{
+  "values": [
+    "compendium:black_plank_item",
+    "compendium:blue_plank_item",
+    "compendium:brown_plank_item",
+    "compendium:cyan_plank_item",
+    "compendium:gray_plank_item",
+    "compendium:green_plank_item",
+    "compendium:light_blue_plank_item",
+    "compendium:light_gray_plank_item",
+    "compendium:lime_plank_item",
+    "compendium:magenta_plank_item",
+    "compendium:orange_plank_item",
+    "compendium:pink_plank_item",
+    "compendium:purple_plank_item",
+    "compendium:red_plank_item",
+    "compendium:white_plank_item",
+    "compendium:yellow_plank_item"
+  ]
+}
